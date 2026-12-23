@@ -20,12 +20,15 @@
 
 let darkclickBtn = document.getElementById("darkclickBtn")
 let whiteclickBtn = document.getElementById("whiteclickBtn")
+let friends = document.getElementById("friends")
 
 darkclickBtn.addEventListener("click", ()=>{
     document.body.style.background = "#000";
+    friends.style.color ="#fff";
 });
 whiteclickBtn.addEventListener("click", ()=>{
     document.body.style.background = "pink";
+    friends.style.color ="#000";
 });
 
 // function Dark() {
